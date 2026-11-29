@@ -1,0 +1,749 @@
+{
+  "methods": [
+    "softmax",
+    "temperature",
+    "mc_dropout",
+    "ensemble"
+  ],
+  "practical_difference": 0.01,
+  "per_condition": [
+    {
+      "corruption": "clean",
+      "severity": 0,
+      "auroc": {
+        "softmax": 0.9244402428981151,
+        "temperature": 0.9244579060745872,
+        "mc_dropout": 0.9121985612552488,
+        "ensemble": 0.924354238268087
+      },
+      "auroc_best": [
+        "softmax",
+        "temperature",
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.0345827561413121,
+        "temperature": 0.025685892566147013,
+        "mc_dropout": 0.02107669067943198,
+        "ensemble": 0.02023098541694319
+      },
+      "ece_best": [
+        "temperature",
+        "mc_dropout",
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.9335470085470086,
+        "temperature": 0.9335470085470086,
+        "mc_dropout": 0.941025641025641,
+        "ensemble": 0.9314102564102564
+      }
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 1,
+      "auroc": {
+        "softmax": 0.8282768324991202,
+        "temperature": 0.828752187365581,
+        "mc_dropout": 0.8559945421544559,
+        "ensemble": 0.8091437297599591
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.1154496161474122,
+        "temperature": 0.0951244243603741,
+        "mc_dropout": 0.050391455166614973,
+        "ensemble": 0.09022343336071215
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.8170940170940171,
+        "temperature": 0.8170940170940171,
+        "mc_dropout": 0.8523504273504273,
+        "ensemble": 0.7854700854700855
+      }
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 2,
+      "auroc": {
+        "softmax": 0.7769038706608593,
+        "temperature": 0.778768827052029,
+        "mc_dropout": 0.8153029948173538,
+        "ensemble": 0.7457664639802123
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.19165916120012602,
+        "temperature": 0.16439563368375484,
+        "mc_dropout": 0.11648220979632476,
+        "ensemble": 0.1568645664387279
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.7102564102564103,
+        "temperature": 0.7102564102564103,
+        "mc_dropout": 0.7491452991452991,
+        "ensemble": 0.6688034188034188
+      }
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 3,
+      "auroc": {
+        "softmax": 0.7278693467560327,
+        "temperature": 0.731005000133515,
+        "mc_dropout": 0.7654996111061356,
+        "ensemble": 0.7030563509390055
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.3139763271324655,
+        "temperature": 0.2809089477946106,
+        "mc_dropout": 0.2115988466856826,
+        "ensemble": 0.2604456596267529
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.5615384615384615,
+        "temperature": 0.5615384615384615,
+        "mc_dropout": 0.6181623931623932,
+        "ensemble": 0.5177350427350428
+      }
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 4,
+      "auroc": {
+        "softmax": 0.7400354241497337,
+        "temperature": 0.744047870737908,
+        "mc_dropout": 0.7602011665594117,
+        "ensemble": 0.7186002513736552
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.459593418186419,
+        "temperature": 0.42586070271766086,
+        "mc_dropout": 0.33584365659098847,
+        "ensemble": 0.38660990537868606
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.4098290598290598,
+        "temperature": 0.4098290598290598,
+        "mc_dropout": 0.4724358974358974,
+        "ensemble": 0.37735042735042734
+      }
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 5,
+      "auroc": {
+        "softmax": 0.7685448141726701,
+        "temperature": 0.7728092143137868,
+        "mc_dropout": 0.7697798423020659,
+        "ensemble": 0.6881720383651603
+      },
+      "auroc_best": [
+        "softmax",
+        "temperature",
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.5556046307978467,
+        "temperature": 0.5218784308013243,
+        "mc_dropout": 0.44099208120988986,
+        "ensemble": 0.467660971202402
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.32094017094017097,
+        "temperature": 0.32094017094017097,
+        "mc_dropout": 0.36709401709401707,
+        "ensemble": 0.3034188034188034
+      }
+    },
+    {
+      "corruption": "gaussian_blur",
+      "severity": 1,
+      "auroc": {
+        "softmax": 0.8115623835601758,
+        "temperature": 0.810334916166424,
+        "mc_dropout": 0.8074006361250338,
+        "ensemble": 0.807116101521121
+      },
+      "auroc_best": [
+        "softmax",
+        "temperature",
+        "mc_dropout",
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.11219848273401586,
+        "temperature": 0.09008541352346412,
+        "mc_dropout": 0.08429893127236611,
+        "ensemble": 0.11792496557419117
+      },
+      "ece_best": [
+        "temperature",
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.8202991452991453,
+        "temperature": 0.8202991452991453,
+        "mc_dropout": 0.8322649572649573,
+        "ensemble": 0.7668803418803419
+      }
+    },
+    {
+      "corruption": "gaussian_blur",
+      "severity": 2,
+      "auroc": {
+        "softmax": 0.7522118725316487,
+        "temperature": 0.7512933380952216,
+        "mc_dropout": 0.7355339640946383,
+        "ensemble": 0.7660269945137153
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.1951700684415479,
+        "temperature": 0.16470298319418206,
+        "mc_dropout": 0.17816566865668337,
+        "ensemble": 0.2396545209340815
+      },
+      "ece_best": [
+        "temperature"
+      ],
+      "accuracy": {
+        "softmax": 0.6982905982905983,
+        "temperature": 0.6982905982905983,
+        "mc_dropout": 0.683974358974359,
+        "ensemble": 0.6126068376068377
+      }
+    },
+    {
+      "corruption": "gaussian_blur",
+      "severity": 3,
+      "auroc": {
+        "softmax": 0.7107435801784192,
+        "temperature": 0.7095618284983238,
+        "mc_dropout": 0.7015419411080976,
+        "ensemble": 0.7493183381355145
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.2604946538933322,
+        "temperature": 0.22626808891948472,
+        "mc_dropout": 0.22806042130941,
+        "ensemble": 0.2746079999762468
+      },
+      "ece_best": [
+        "temperature",
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.622008547008547,
+        "temperature": 0.622008547008547,
+        "mc_dropout": 0.6196581196581197,
+        "ensemble": 0.5662393162393162
+      }
+    },
+    {
+      "corruption": "gaussian_blur",
+      "severity": 4,
+      "auroc": {
+        "softmax": 0.6030066280269183,
+        "temperature": 0.6021179479050087,
+        "mc_dropout": 0.6009023971999905,
+        "ensemble": 0.6840665381448887
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.3546022092907602,
+        "temperature": 0.31795107933382194,
+        "mc_dropout": 0.2903117761684534,
+        "ensemble": 0.29168740328815246
+      },
+      "ece_best": [
+        "mc_dropout",
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.5017094017094017,
+        "temperature": 0.5017094017094017,
+        "mc_dropout": 0.5316239316239316,
+        "ensemble": 0.4995726495726496
+      }
+    },
+    {
+      "corruption": "gaussian_blur",
+      "severity": 5,
+      "auroc": {
+        "softmax": 0.6099999397200404,
+        "temperature": 0.6105975863515283,
+        "mc_dropout": 0.6043849622754728,
+        "ensemble": 0.7099926513203831
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.4810806368023921,
+        "temperature": 0.43987181564936273,
+        "mc_dropout": 0.4047489528090526,
+        "ensemble": 0.4069191212614632
+      },
+      "ece_best": [
+        "mc_dropout",
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.3767094017094017,
+        "temperature": 0.3767094017094017,
+        "mc_dropout": 0.39914529914529917,
+        "ensemble": 0.3561965811965812
+      }
+    },
+    {
+      "corruption": "contrast",
+      "severity": 1,
+      "auroc": {
+        "softmax": 0.8285646050689932,
+        "temperature": 0.8310092681285113,
+        "mc_dropout": 0.81688817369524,
+        "ensemble": 0.8767004499496686
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.15689609553187323,
+        "temperature": 0.13518942281221732,
+        "mc_dropout": 0.1301963843532607,
+        "ensemble": 0.1149965271481082
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.7713675213675214,
+        "temperature": 0.7713675213675214,
+        "mc_dropout": 0.7730769230769231,
+        "ensemble": 0.7632478632478632
+      }
+    },
+    {
+      "corruption": "contrast",
+      "severity": 2,
+      "auroc": {
+        "softmax": 0.7950903622708074,
+        "temperature": 0.7976773691678126,
+        "mc_dropout": 0.780553399964968,
+        "ensemble": 0.8143653384050913
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.20769291328441383,
+        "temperature": 0.180684825599703,
+        "mc_dropout": 0.20190025198663403,
+        "ensemble": 0.11981521234171004
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.7040598290598291,
+        "temperature": 0.7040598290598291,
+        "mc_dropout": 0.686965811965812,
+        "ensemble": 0.7192307692307692
+      }
+    },
+    {
+      "corruption": "contrast",
+      "severity": 3,
+      "auroc": {
+        "softmax": 0.6657793095697455,
+        "temperature": 0.6641465150692116,
+        "mc_dropout": 0.6311812796846322,
+        "ensemble": 0.7714523105982121
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.2755425185538255,
+        "temperature": 0.23492448094308885,
+        "mc_dropout": 0.2669088426913716,
+        "ensemble": 0.13609994993123234
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.5790598290598291,
+        "temperature": 0.5790598290598291,
+        "mc_dropout": 0.5482905982905983,
+        "ensemble": 0.5820512820512821
+      }
+    },
+    {
+      "corruption": "contrast",
+      "severity": 4,
+      "auroc": {
+        "softmax": 0.6301594242869377,
+        "temperature": 0.6317540946071318,
+        "mc_dropout": 0.5978351068323415,
+        "ensemble": 0.7127825655586548
+      },
+      "auroc_best": [
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.37903731737890817,
+        "temperature": 0.33022729452603905,
+        "mc_dropout": 0.3272637736561716,
+        "ensemble": 0.11450933221186328
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.4341880341880342,
+        "temperature": 0.4341880341880342,
+        "mc_dropout": 0.44508547008547006,
+        "ensemble": 0.5292735042735043
+      }
+    },
+    {
+      "corruption": "contrast",
+      "severity": 5,
+      "auroc": {
+        "softmax": 0.589923283669017,
+        "temperature": 0.5898987915636735,
+        "mc_dropout": 0.6160162081467264,
+        "ensemble": 0.6323190511580833
+      },
+      "auroc_best": [
+        "mc_dropout",
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.49167359295563823,
+        "temperature": 0.43559417815035223,
+        "mc_dropout": 0.41677428599860933,
+        "ensemble": 0.13037008728481767
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.3267094017094017,
+        "temperature": 0.3267094017094017,
+        "mc_dropout": 0.33397435897435895,
+        "ensemble": 0.44893162393162395
+      }
+    },
+    {
+      "corruption": "stain_shift",
+      "severity": 1,
+      "auroc": {
+        "softmax": 0.8314738415817703,
+        "temperature": 0.8317153734202501,
+        "mc_dropout": 0.8523168251464012,
+        "ensemble": 0.8372578470906789
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.11852499565634972,
+        "temperature": 0.10294430374971822,
+        "mc_dropout": 0.07364764520500461,
+        "ensemble": 0.08368389749756226
+      },
+      "ece_best": [
+        "mc_dropout"
+      ],
+      "accuracy": {
+        "softmax": 0.830982905982906,
+        "temperature": 0.830982905982906,
+        "mc_dropout": 0.8566239316239316,
+        "ensemble": 0.8294871794871795
+      }
+    },
+    {
+      "corruption": "stain_shift",
+      "severity": 2,
+      "auroc": {
+        "softmax": 0.7562429748477666,
+        "temperature": 0.7577848972795809,
+        "mc_dropout": 0.7873321407734664,
+        "ensemble": 0.7716250412659872
+      },
+      "auroc_best": [
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.22987360344865385,
+        "temperature": 0.20955098355427768,
+        "mc_dropout": 0.18266415806789685,
+        "ensemble": 0.1639398701680012
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.7034188034188035,
+        "temperature": 0.7034188034188035,
+        "mc_dropout": 0.7151709401709402,
+        "ensemble": 0.7102564102564103
+      }
+    },
+    {
+      "corruption": "stain_shift",
+      "severity": 3,
+      "auroc": {
+        "softmax": 0.6910949463910483,
+        "temperature": 0.6923078383618289,
+        "mc_dropout": 0.7106122606286884,
+        "ensemble": 0.719189990866105
+      },
+      "auroc_best": [
+        "mc_dropout",
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.3241437043262343,
+        "temperature": 0.29975263562976806,
+        "mc_dropout": 0.2709216138873345,
+        "ensemble": 0.244887073061023
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.5976495726495726,
+        "temperature": 0.5976495726495726,
+        "mc_dropout": 0.6143162393162394,
+        "ensemble": 0.5895299145299145
+      }
+    },
+    {
+      "corruption": "stain_shift",
+      "severity": 4,
+      "auroc": {
+        "softmax": 0.6589540451813005,
+        "temperature": 0.6593129627394303,
+        "mc_dropout": 0.6741464262358057,
+        "ensemble": 0.6762772616270043
+      },
+      "auroc_best": [
+        "mc_dropout",
+        "ensemble"
+      ],
+      "ece": {
+        "softmax": 0.4290607156120559,
+        "temperature": 0.4001776343705053,
+        "mc_dropout": 0.38312153428729273,
+        "ensemble": 0.3382527116781626
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.47286324786324785,
+        "temperature": 0.47286324786324785,
+        "mc_dropout": 0.4797008547008547,
+        "ensemble": 0.4576923076923077
+      }
+    },
+    {
+      "corruption": "stain_shift",
+      "severity": 5,
+      "auroc": {
+        "softmax": 0.6427659032689416,
+        "temperature": 0.6432021239144925,
+        "mc_dropout": 0.6482418554495653,
+        "ensemble": 0.6272118889434635
+      },
+      "auroc_best": [
+        "softmax",
+        "temperature",
+        "mc_dropout"
+      ],
+      "ece": {
+        "softmax": 0.5197509687903346,
+        "temperature": 0.4859309221052716,
+        "mc_dropout": 0.48074091301641914,
+        "ensemble": 0.40610822450019357
+      },
+      "ece_best": [
+        "ensemble"
+      ],
+      "accuracy": {
+        "softmax": 0.3574786324786325,
+        "temperature": 0.3574786324786325,
+        "mc_dropout": 0.35854700854700855,
+        "ensemble": 0.3452991452991453
+      }
+    }
+  ],
+  "averages": {
+    "auroc": {
+      "softmax": 0.7209601694195974,
+      "temperature": 0.7219048975435625,
+      "mc_dropout": 0.7265832867150246,
+      "ensemble": 0.7410220601758283
+    },
+    "ece": {
+      "softmax": 0.30860128150823024,
+      "temperature": 0.2771012100709491,
+      "mc_dropout": 0.25375167014077304,
+      "ensemble": 0.22726307164320453
+    },
+    "accuracy": {
+      "softmax": 0.5808226495726495,
+      "temperature": 0.5808226495726495,
+      "mc_dropout": 0.5968803418803419,
+      "ensemble": 0.5714636752136751
+    }
+  },
+  "wins": {
+    "auroc": {
+      "sole_winner": {
+        "softmax": 0,
+        "temperature": 0,
+        "mc_dropout": 6,
+        "ensemble": 8
+      },
+      "best_or_tied": {
+        "softmax": 3,
+        "temperature": 3,
+        "mc_dropout": 12,
+        "ensemble": 12
+      },
+      "by_corruption": {
+        "gaussian_noise": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 4,
+          "ensemble": 0
+        },
+        "gaussian_blur": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 0,
+          "ensemble": 4
+        },
+        "contrast": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 0,
+          "ensemble": 4
+        },
+        "stain_shift": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 2,
+          "ensemble": 0
+        }
+      }
+    },
+    "ece": {
+      "sole_winner": {
+        "softmax": 0,
+        "temperature": 1,
+        "mc_dropout": 6,
+        "ensemble": 9
+      },
+      "best_or_tied": {
+        "softmax": 0,
+        "temperature": 3,
+        "mc_dropout": 10,
+        "ensemble": 11
+      },
+      "by_corruption": {
+        "gaussian_noise": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 5,
+          "ensemble": 0
+        },
+        "gaussian_blur": {
+          "softmax": 0,
+          "temperature": 1,
+          "mc_dropout": 0,
+          "ensemble": 0
+        },
+        "contrast": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 0,
+          "ensemble": 5
+        },
+        "stain_shift": {
+          "softmax": 0,
+          "temperature": 0,
+          "mc_dropout": 1,
+          "ensemble": 4
+        }
+      }
+    }
+  },
+  "cost": {
+    "softmax": {
+      "trained_models": 1,
+      "forward_passes_per_image": 1,
+      "time_relative_to_softmax": 1.0,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889
+    },
+    "temperature": {
+      "trained_models": 1,
+      "forward_passes_per_image": 1,
+      "time_relative_to_softmax": 0.9847240003023147,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889
+    },
+    "mc_dropout": {
+      "trained_models": 1,
+      "forward_passes_per_image": 30,
+      "time_relative_to_softmax": 34.04438630696348,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889
+    },
+    "ensemble": {
+      "trained_models": 5,
+      "forward_passes_per_image": 5,
+      "time_relative_to_softmax": 5.2267715451372325,
+      "storage_mb": 75.338448,
+      "training_minutes_estimate": 626.7444444444445
+    }
+  }
+}

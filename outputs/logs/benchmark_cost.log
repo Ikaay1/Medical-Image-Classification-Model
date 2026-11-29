@@ -1,0 +1,8 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Timing on 4680 held-out clean test images, median of 3 runs
+method       models passes      sec  ms/img  x soft     MB train min
+softmax           1      1     1.27   0.271     1.0   15.1       125
+temperature       1      1     1.25   0.267     1.0   15.1       125
+mc_dropout        1     30    43.16   9.221    34.0   15.1       125
+ensemble          5      5     6.63   1.416     5.2   75.3       627
+Saved /Users/ikechukwumgbemele/Documents/ToMove/Fisk University/6th Semester/Senior Seminar 1/SS1 Project/outputs/metrics/method_cost.json

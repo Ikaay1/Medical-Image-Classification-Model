@@ -1,0 +1,83 @@
+{
+  "n_images": 4680,
+  "repeats": 3,
+  "batch_size": 128,
+  "machine": "arm64 macOS-15.7.7-arm64-arm-64bit",
+  "recorded_training_minutes": {
+    "baseline_cnn": 165.10666666666665,
+    "ensemble_seed43": 115.21000000000001,
+    "ensemble_seed44": 1023.5166666666667,
+    "ensemble_seed45": 344.24,
+    "ensemble_seed46": 95.73
+  },
+  "interrupted_runs_excluded": [
+    "ensemble_seed44",
+    "ensemble_seed45"
+  ],
+  "training_minutes_per_model": 125.3488888888889,
+  "model_file_mb": {
+    "baseline_cnn": 15.067689,
+    "ensemble_seed43": 15.06769,
+    "ensemble_seed44": 15.067691,
+    "ensemble_seed45": 15.067689,
+    "ensemble_seed46": 15.067689
+  },
+  "results": {
+    "softmax": {
+      "trained_models": 1,
+      "forward_passes_per_image": 1,
+      "seconds_for_heldout_set": 1.267633874900639,
+      "all_runs_seconds": [
+        1.267633874900639,
+        1.349791457876563,
+        1.250142457894981
+      ],
+      "ms_per_image": 0.27086193908133316,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889,
+      "time_relative_to_softmax": 1.0
+    },
+    "temperature": {
+      "trained_models": 1,
+      "forward_passes_per_image": 1,
+      "seconds_for_heldout_set": 1.2482695002108812,
+      "all_runs_seconds": [
+        1.216867333976552,
+        1.322078041965142,
+        1.2482695002108812
+      ],
+      "ms_per_image": 0.2667242521818122,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889,
+      "time_relative_to_softmax": 0.9847240003023147
+    },
+    "mc_dropout": {
+      "trained_models": 1,
+      "forward_passes_per_image": 30,
+      "seconds_for_heldout_set": 43.155817332910374,
+      "all_runs_seconds": [
+        42.053716249996796,
+        43.661511207930744,
+        43.155817332910374
+      ],
+      "ms_per_image": 9.221328489938115,
+      "storage_mb": 15.0676896,
+      "training_minutes_estimate": 125.3488888888889,
+      "time_relative_to_softmax": 34.04438630696348
+    },
+    "ensemble": {
+      "trained_models": 5,
+      "forward_passes_per_image": 5,
+      "seconds_for_heldout_set": 6.62563266698271,
+      "all_runs_seconds": [
+        7.470340457977727,
+        6.62563266698271,
+        6.567728333873674
+      ],
+      "ms_per_image": 1.4157334758510065,
+      "storage_mb": 75.338448,
+      "training_minutes_estimate": 626.7444444444445,
+      "time_relative_to_softmax": 5.2267715451372325
+    }
+  }
+}

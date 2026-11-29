@@ -633,6 +633,14 @@ for s in 43 44 45 46; do .venv/bin/python -m src.train --seed $s --name ensemble
 .venv/bin/python -m src.evaluate_detection
 .venv/bin/python -m src.evaluate_shift_detection
 .venv/bin/python -m src.bootstrap_ci
+
+# --- Final report ---
+
+# Time every method on the 4,680 held-out images (~3 min)
+.venv/bin/python -m src.benchmark_cost
+
+# Best method per condition from the bootstrap results, plus averages (instant)
+.venv/bin/python -m src.final_summary
 ```
 
 Artifacts land in `outputs/` (git-ignored):
